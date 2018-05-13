@@ -22,18 +22,18 @@ This will be necessary to be able to see the charts on the graph component.
 
 ### Components
 
-**Nav** -- Component that holds the navigation bar.
-**Landing** -- Landing page component. What the user will see when they first open the App.
-**Login** -- User login component.
-**Registration** -- User registration component.
-**Dashboard** -- Once logged in the user will be directed to the Dashboard component where they can choose where to go: Search Foods or Graphs.
-**FoodSearch** -- User is able to search for foods and added to their meals. Then submit to the back-end for persistence.
-**Graph** -- User can see a graphical representation of their nutrition habits by entering a date range.
-**AddMeal** -- NOT IMPLEMENTED YET
-**Summary** -- NOT IMPLEMENTED YET
+* **Nav** -- Component that holds the navigation bar.
+* **Landing** -- Landing page component. What the user will see when they first open the App.
+* **Login** -- User login component.
+* **Registration** -- User registration component.
+* **Dashboard** -- Once logged in the user will be directed to the Dashboard component where they can choose where to go: Search Foods or Graphs.
+* **FoodSearch** -- User is able to search for foods and added to their meals. Then submit to the back-end for persistence.
+* **Graph** -- User can see a graphical representation of their nutrition habits by entering a date range.
+* **AddMeal** -- NOT IMPLEMENTED YET
+* **Summary** -- NOT IMPLEMENTED YET
 
 ### Services
 
-**UserService** -- Handles all the user and their registration.
-**FoodInfoServic**e -- All the Nutritionix calls and responses transactions. Also transaction exchange to the back-end.
-**GraphService** -- Receives data from back-end to convert into graphical representation and pass it to the component.
+* **UserService** -- Handles all the user and their registration.
+* **FoodInfoServic**e -- All the Nutritionix calls and responses transactions. Also transaction exchange to the back-end.
+* **GraphService** -- Receives data from back-end to convert into graphical representation and pass it to the component.
